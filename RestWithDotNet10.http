@@ -1,0 +1,6 @@
+@RestWithDotNet10_HostAddress = http://localhost:5132
+
+GET {{RestWithDotNet10_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
